@@ -1,0 +1,9 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false
+headless = true
+
+[client]
+toolbarMode = "minimal"

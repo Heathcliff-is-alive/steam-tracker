@@ -1,0 +1,49 @@
+# Секреты
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Данные (SQLite и служебные файлы — не хранятся в git)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+data/*.sqbpro
+data/backup/
+data/бек/
+
+# Кэши инструментов
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Документы и артефакты (бинарники; передаются отдельно)
+*.docx
+*.pdf
+out*.pdf
+*.log
+*.tmp
+
+# Внутренние рабочие документы (остаются только локально)
+docs/PLAN.md
+docs/SESSIONS.md
+docs/AUDIT.md
+docs/STATE.md
+docs/HANDOFF_PROMPT.md
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+# Нормализация переводов строк в текстовых файлах
+* text=auto
+
+# Бинарные файлы — без преобразований
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.docx binary
+*.pdf binary
+*.db binary

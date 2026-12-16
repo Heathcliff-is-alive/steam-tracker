@@ -1,0 +1,5 @@
+# Зависимости для разработки и тестов (не для продакшена).
+# Установка: python -m pip install -r requirements-dev.txt
+pytest
+httpx2
+ruff
